@@ -33,3 +33,5 @@ At 12 Joseph Ramirez Road, Lindsey resides with Joseph along with his younger si
 * Cornelius
 * Mike
 * Anna
+
+The show also features other supporting characters.
